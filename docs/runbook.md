@@ -18,4 +18,4 @@ Actions → Publish documentation → Run workflow.
 
 ## Восстановление
 
-Перед восстановлением изучите [инструкцию](recovery.md).
+Перед восстановлением изучите [журнал инцидентов](incidents.md).
