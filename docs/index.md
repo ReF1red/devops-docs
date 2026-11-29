@@ -12,3 +12,5 @@
 4. Дождаться сборки MkDocs и публикации GitHub Pages.
 
 Адрес сайта: https://ref1red.github.io/devops-docs/
+
+[Проверка ссылки](missing-page.md)
